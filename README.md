@@ -25,3 +25,10 @@ Learning to build and evaluate LLM applications that run on everyday hardware.
 ## 📫 Reach me
 LinkedIn: [Karan Dewangan](https://www.linkedin.com/in/karan-dewangan-a65752376/)  
 GitHub: [@Karan-2005-AI](https://github.com/Karan-2005-AI)
+
+
+## Play my game
+**[Glowloop](https://karan-2005-ai.github.io/glowloop/)** is an installable one-tap orbit game with an adaptive-difficulty AI coach, a chatbot companion and daily challenges ([source](https://github.com/Karan-2005-AI/glowloop)).
+
+## Resume
+[Download my resume (PDF)](Karan_Dewangan_Resume.pdf)
